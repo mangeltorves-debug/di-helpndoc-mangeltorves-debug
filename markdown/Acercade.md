@@ -1,5 +1,9 @@
 # Acerca de.
 
+GymFit
+
+&#49;.0-SNAPSHOT
+
 |  | Nombre del programa, autor, versión 1.0-SNAPSHOT y palabra del día. |
 | --- | --- |
 
