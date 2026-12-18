@@ -1,6 +1,6 @@
 # Uso de la aplicación.
 
-|  | Registro, búsqueda, consulta, renovación de cuotas, congelación y baja de socios. |
+|  | Registro, búsqueda, consulta, renovación de cuotas, congelación y baja de socios.&nbsp; [Alta de socios](<AltaSocios.md>) |
 | --- | --- |
 
 ***
